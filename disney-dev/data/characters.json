@@ -1,0 +1,86 @@
+[
+  {
+    "_id": 112,
+    "films": ["Hercules (film)"],
+    "name": "Achilles",
+    "imageUrl": "https://static.wikia.nocookie.net/disney/images/6/67/HATS_Achilles.png",
+    "url": "https://api.disneyapi.dev/characters/112"
+  },
+  {
+    "_id": 18,
+    "films": ["The Fox and the Hound", "The Fox and the Hound 2"],
+    "name": "Abigail the Cow",
+    "imageUrl": "https://static.wikia.nocookie.net/disney/images/0/05/Fox-disneyscreencaps_com-901.jpg",
+    "url": "https://api.disneyapi.dev/characters/18"
+  },
+  {
+    "_id": 16,
+    "films": ["Cheetah"],
+    "name": "Abdullah",
+    "imageUrl": "https://static.wikia.nocookie.net/disney/images/3/3a/Abdullah.jpg",
+    "url": "https://api.disneyapi.dev/characters/16"
+  },
+  {
+    "_id": 45,
+    "films": ["Mary Poppins (film)", "Mary Poppins Returns"],
+    "name": "Admiral Boom and Mr. Binnacle",
+    "imageUrl": "https://static.wikia.nocookie.net/disney/images/b/be/Marypoppins-disneyscreencaps_com-1086.jpg",
+    "url": "https://api.disneyapi.dev/characters/45"
+  },
+  {
+    "_id": 7,
+    "films": [],
+    "name": ".GIFfany",
+    "imageUrl": "https://static.wikia.nocookie.net/disney/images/5/51/Giffany.png",
+    "url": "https://api.disneyapi.dev/characters/7"
+  },
+  {
+    "_id": 139,
+    "films": ["The Lion King", "The Lion King (2019 film)"],
+    "name": "Ahadi",
+    "imageUrl": "https://static.wikia.nocookie.net/disney/images/b/b3/Ahadihead.png",
+    "url": "https://api.disneyapi.dev/characters/139"
+  },
+  {
+    "_id": 206,
+    "films": ["Treasure Planet"],
+    "name": "Captain Amelia",
+    "imageUrl": "https://static.wikia.nocookie.net/disney/images/0/0c/Profile_-_Captain_Amelia.png",
+    "url": "https://api.disneyapi.dev/characters/206"
+  },
+  {
+    "_id": 291,
+    "films": [],
+    "name": "Aqua",
+    "imageUrl": "https://static.wikia.nocookie.net/disney/images/0/0a/Aqua_KHIII.png",
+    "url": "https://api.disneyapi.dev/characters/291"
+  },
+  {
+    "_id": 310,
+    "films": [],
+    "name": "Queen Ariel",
+    "imageUrl": "https://static.wikia.nocookie.net/disney/images/e/e8/Char_49883.jpg",
+    "url": "https://api.disneyapi.dev/characters/310"
+  },
+  {
+    "_id": 450,
+    "films": ["The Jungle Book", "The Jungle Book 2"],
+    "name": "Baloo",
+    "imageUrl": "https://static.wikia.nocookie.net/disney/images/3/31/Profile_-_Baloo.jpeg",
+    "url": "https://api.disneyapi.dev/characters/450"
+  },
+  {
+    "_id": 500,
+    "films": ["The Sword in the Stone"],
+    "name": "Sir Bart",
+    "imageUrl": "https://static.wikia.nocookie.net/disney/images/6/6d/Sword-in-stone-disneyscreencaps.com-8698.jpg",
+    "url": "https://api.disneyapi.dev/characters/500"
+  },
+  {
+    "_id": 566,
+    "films": ["The Haunted Mansion (film)", "Haunted Mansion (2023 film)"],
+    "name": "Beheaded Knight",
+    "imageUrl": "https://static.wikia.nocookie.net/disney/images/f/fb/Beheaded_Knight.png",
+    "url": "https://api.disneyapi.dev/characters/566"
+  }
+]
